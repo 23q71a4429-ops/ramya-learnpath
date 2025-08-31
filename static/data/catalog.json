@@ -1,0 +1,1166 @@
+{
+  "domains": {
+    "web development": {
+      "courses": [
+        {
+          "title": "HTML & CSS Fundamentals",
+          "provider": "FreeCodeCamp",
+          "level": "beginner",
+          "est_hours": 20,
+          "url": "https://www.freecodecamp.org/learn/responsive-web-design/",
+          "summary": "Learn the building blocks of web development with HTML5 and CSS3"
+        },
+        {
+          "title": "JavaScript Algorithms and Data Structures",
+          "provider": "FreeCodeCamp",
+          "level": "beginner",
+          "est_hours": 40,
+          "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/",
+          "summary": "Master JavaScript fundamentals and problem-solving skills"
+        },
+        {
+          "title": "React - The Complete Guide",
+          "provider": "Udemy",
+          "level": "intermediate",
+          "est_hours": 50,
+          "url": "https://www.udemy.com/course/react-the-complete-guide-incl-redux/",
+          "summary": "Dive deep into React with hooks, context API, and Redux"
+        },
+        {
+          "title": "Node.js API Masterclass",
+          "provider": "Udemy",
+          "level": "intermediate",
+          "est_hours": 35,
+          "url": "https://www.udemy.com/course/nodejs-api-masterclass/",
+          "summary": "Build a RESTful API using Node.js, Express, and MongoDB"
+        },
+        {
+          "title": "Advanced CSS and Sass",
+          "provider": "Udemy",
+          "level": "advanced",
+          "est_hours": 30,
+          "url": "https://www.udemy.com/course/advanced-css-and-sass/",
+          "summary": "Master advanced CSS techniques, flexbox, grid, and animations"
+        }
+      ],
+      "projects": [
+        {
+          "title": "Personal Portfolio Website",
+          "level": "beginner",
+          "est_hours": 15,
+          "repo_idea": "Create a responsive portfolio showcasing your skills and projects",
+          "summary": "HTML, CSS, and JavaScript project to showcase your work"
+        },
+        {
+          "title": "E-commerce Product Page",
+          "level": "intermediate",
+          "est_hours": 25,
+          "repo_idea": "Build a product page with shopping cart functionality",
+          "summary": "React project with state management for e-commerce"
+        },
+        {
+          "title": "Full-stack Blog Application",
+          "level": "advanced",
+          "est_hours": 40,
+          "repo_idea": "Create a blog with user authentication and CRUD operations",
+          "summary": "MERN stack application with user authentication"
+        }
+      ],
+      "tutorials": [
+        {
+          "title": "CSS Grid Layout Tutorial",
+          "source": "CSS-Tricks",
+          "level": "beginner",
+          "url": "https://css-tricks.com/snippets/css/complete-guide-grid/",
+          "summary": "Complete guide to CSS Grid layout"
+        },
+        {
+          "title": "JavaScript ES6+ Features",
+          "source": "MDN Web Docs",
+          "level": "intermediate",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+          "summary": "Comprehensive guide to modern JavaScript features"
+        }
+      ]
+    },
+    "data science": {
+      "courses": [
+        {
+          "title": "Python for Data Science and Machine Learning",
+          "provider": "Udemy",
+          "level": "beginner",
+          "est_hours": 45,
+          "url": "https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/",
+          "summary": "Learn Python, NumPy, Pandas, Matplotlib, and more"
+        },
+        {
+          "title": "Data Science Specialization",
+          "provider": "Coursera",
+          "level": "intermediate",
+          "est_hours": 60,
+          "url": "https://www.coursera.org/specializations/jhu-data-science",
+          "summary": "Comprehensive data science program from Johns Hopkins"
+        }
+      ],
+      "projects": [
+        {
+          "title": "COVID-19 Data Analysis",
+          "level": "beginner",
+          "est_hours": 20,
+          "repo_idea": "Analyze COVID-19 data trends and create visualizations",
+          "summary": "Pandas and Matplotlib project for data analysis"
+        }
+      ],
+      "tutorials": [
+        {
+          "title": "Pandas Tutorial",
+          "source": "DataCamp",
+          "level": "beginner",
+          "url": "https://www.datacamp.com/community/tutorials/pandas",
+          "summary": "Complete pandas tutorial for data manipulation"
+        }
+      ]
+    },
+    "cybersecurity": {
+      "courses": [
+        {
+          "title": "Introduction to Cybersecurity",
+          "provider": "Cisco",
+          "level": "beginner",
+          "est_hours": 15,
+          "url": "https://www.netacad.com/courses/cybersecurity/introduction-cybersecurity",
+          "summary": "Learn cybersecurity basics and career pathways"
+        }
+      ],
+      "projects": [
+        {
+          "title": "Network Vulnerability Scanner",
+          "level": "intermediate",
+          "est_hours": 30,
+          "repo_idea": "Build a simple network scanner using Python",
+          "summary": "Python project for network security analysis"
+        }
+      ],
+      "tutorials": [
+        {
+          "title": "Ethical Hacking Tutorial",
+          "source": "Cybrary",
+          "level": "beginner",
+          "url": "https://www.cybrary.it/course/ethical-hacking/",
+          "summary": "Free ethical hacking course for beginners"
+        }
+      ]
+    },
+    "mobile development": {
+      "courses": [
+        {
+          "title": "iOS & Swift - The Complete iOS App Development Bootcamp",
+          "provider": "Udemy",
+          "level": "beginner",
+          "est_hours": 60,
+          "url": "https://www.udemy.com/course/ios-13-app-development-bootcamp/",
+          "summary": "Learn iOS development with Swift and Xcode"
+        }
+      ],
+      "projects": [
+        {
+          "title": "Weather App",
+          "level": "beginner",
+          "est_hours": 20,
+          "repo_idea": "Build a weather application using a public API",
+          "summary": "iOS or Android app with API integration"
+        }
+      ]
+    },
+    "cloud computing": {
+      "courses": [
+        {
+          "title": "AWS Certified Cloud Practitioner",
+          "provider": "AWS",
+          "level": "beginner",
+          "est_hours": 25,
+          "url": "https://aws.amazon.com/training/learn-about/cloud-practitioner/",
+          "summary": "Fundamentals of AWS cloud services"
+        }
+      ]
+    },
+    "ai and machine learning": {
+      "courses": [
+        {
+          "title": "Machine Learning by Andrew Ng",
+          "provider": "Coursera",
+          "level": "intermediate",
+          "est_hours": 55,
+          "url": "https://www.coursera.org/learn/machine-learning",
+          "summary": "The classic ML course by Stanford professor Andrew Ng"
+        }
+      ]
+    },
+    "devops": {
+      "courses": [
+        {
+          "title": "Docker Mastery",
+          "provider": "Udemy",
+          "level": "intermediate",
+          "est_hours": 40,
+          "url": "https://www.udemy.com/course/docker-mastery/",
+          "summary": "Complete Docker course with Kubernetes"
+        }
+      ]
+    },
+    "ui/ux design": {
+      "courses": [
+        {
+          "title": "UI/UX Design Specialization",
+          "provider": "Coursera",
+          "level": "beginner",
+          "est_hours": 35,
+          "url": "https://www.coursera.org/specializations/ui-ux-design",
+          "summary": "Comprehensive UI/UX design program"
+        }
+      ]
+    },
+    "blockchain": {
+      "courses": [
+        {
+          "title": "Blockchain Basics",
+          "provider": "Coursera",
+          "level": "beginner",
+          "est_hours": 20,
+          "url": "https://www.coursera.org/learn/blockchain-basics",
+          "summary": "Introduction to blockchain technology"
+        }
+      ]
+    },
+    "game development": {
+      "courses": [
+        {
+          "title": "Complete C# Unity Game Developer 2D",
+          "provider": "Udemy",
+          "level": "beginner",
+          "est_hours": 50,
+          "url": "https://www.udemy.com/course/unitycourse/",
+          "summary": "Learn Unity and C# for 2D game development"
+        }
+      ]
+    },
+    "python": {
+      "courses": [
+        {
+          "title": "Python for Everybody",
+          "provider": "Coursera",
+          "level": "beginner",
+          "est_hours": 35,
+          "url": "https://www.coursera.org/specializations/python",
+          "summary": "Learn Python fundamentals and basic programming concepts"
+        },
+        {
+          "title": "Python Data Structures",
+          "provider": "Coursera",
+          "level": "intermediate",
+          "est_hours": 25,
+          "url": "https://www.coursera.org/learn/python-data",
+          "summary": "Master Python data structures and algorithms"
+        },
+        {
+          "title": "Advanced Python Programming",
+          "provider": "Udemy",
+          "level": "advanced",
+          "est_hours": 40,
+          "url": "https://www.udemy.com/course/advanced-python-programming/",
+          "summary": "Deep dive into advanced Python concepts and patterns"
+        }
+      ],
+      "projects": [
+        {
+          "title": "Python Calculator",
+          "level": "beginner",
+          "est_hours": 10,
+          "repo_idea": "Build a simple calculator with basic arithmetic operations",
+          "summary": "Basic Python project to practice fundamentals"
+        },
+        {
+          "title": "Web Scraper",
+          "level": "intermediate",
+          "est_hours": 20,
+          "repo_idea": "Create a web scraper to extract data from websites",
+          "summary": "Python project using BeautifulSoup and requests"
+        },
+        {
+          "title": "Django Web Application",
+          "level": "advanced",
+          "est_hours": 35,
+          "repo_idea": "Build a complete web application using Django framework",
+          "summary": "Full-stack Python project with database integration"
+        }
+      ],
+      "tutorials": [
+        {
+          "title": "Python Official Documentation",
+          "source": "Python.org",
+          "level": "beginner",
+          "url": "https://docs.python.org/3/tutorial/",
+          "summary": "Official Python tutorial and documentation"
+        },
+        {
+          "title": "Real Python Tutorials",
+          "source": "Real Python",
+          "level": "intermediate",
+          "url": "https://realpython.com/",
+          "summary": "Practical Python tutorials and articles"
+        }
+      ]
+    },
+    "java": {
+      "courses": [
+        {
+          "title": "Java Programming and Software Engineering Fundamentals",
+          "provider": "Coursera",
+          "level": "beginner",
+          "est_hours": 40,
+          "url": "https://www.coursera.org/specializations/java-programming",
+          "summary": "Learn Java programming basics and software engineering principles"
+        },
+        {
+          "title": "Java Programming Masterclass",
+          "provider": "Udemy",
+          "level": "intermediate",
+          "est_hours": 80,
+          "url": "https://www.udemy.com/course/java-the-complete-java-developer-course/",
+          "summary": "Comprehensive Java programming course covering all concepts"
+        },
+        {
+          "title": "Advanced Java Programming",
+          "provider": "Udemy",
+          "level": "advanced",
+          "est_hours": 45,
+          "url": "https://www.udemy.com/course/java-advanced/",
+          "summary": "Advanced Java concepts including multithreading and performance"
+        }
+      ],
+      "projects": [
+        {
+          "title": "Banking System",
+          "level": "beginner",
+          "est_hours": 15,
+          "repo_idea": "Create a simple banking system with account management",
+          "summary": "Java OOP project to practice class design"
+        },
+        {
+          "title": "Inventory Management System",
+          "level": "intermediate",
+          "est_hours": 30,
+          "repo_idea": "Build an inventory management system with database connectivity",
+          "summary": "Java project with JDBC and MySQL"
+        },
+        {
+          "title": "E-commerce Backend",
+          "level": "advanced",
+          "est_hours": 50,
+          "repo_idea": "Develop a complete e-commerce backend with Spring Boot",
+          "summary": "Java enterprise project with REST API"
+        }
+      ],
+      "tutorials": [
+        {
+          "title": "Java Tutorial for Beginners",
+          "source": "JavaTpoint",
+          "level": "beginner",
+          "url": "https://www.javatpoint.com/java-tutorial",
+          "summary": "Comprehensive Java tutorial for beginners"
+        },
+        {
+          "title": "Baeldung Java Tutorials",
+          "source": "Baeldung",
+          "level": "intermediate",
+          "url": "https://www.baeldung.com/",
+          "summary": "Advanced Java tutorials and best practices"
+        }
+      ]
+    },
+    "sql": {
+      "courses": [
+        {
+          "title": "SQL for Data Science",
+          "provider": "Coursera",
+          "level": "beginner",
+          "est_hours": 20,
+          "url": "https://www.coursera.org/learn/sql-for-data-science",
+          "summary": "Learn SQL fundamentals for data analysis and manipulation"
+        },
+        {
+          "title": "The Complete SQL Bootcamp",
+          "provider": "Udemy",
+          "level": "intermediate",
+          "est_hours": 35,
+          "url": "https://www.udemy.com/course/the-complete-sql-bootcamp/",
+          "summary": "Master SQL from basic to advanced queries"
+        },
+        {
+          "title": "Advanced SQL: Logical Query Processing",
+          "provider": "Udemy",
+          "level": "advanced",
+          "est_hours": 25,
+          "url": "https://www.udemy.com/course/advanced-sql/",
+          "summary": "Deep dive into SQL query processing and optimization"
+        }
+      ],
+      "projects": [
+        {
+          "title": "Library Database System",
+          "level": "beginner",
+          "est_hours": 12,
+          "repo_idea": "Create a database schema for a library management system",
+          "summary": "SQL project to practice database design"
+        },
+        {
+          "title": "E-commerce Data Analysis",
+          "level": "intermediate",
+          "est_hours": 22,
+          "repo_idea": "Analyze e-commerce data with complex SQL queries",
+          "summary": "SQL project for data analysis and reporting"
+        },
+        {
+          "title": "Database Performance Optimization",
+          "level": "advanced",
+          "est_hours": 30,
+          "repo_idea": "Optimize database performance with indexing and query tuning",
+          "summary": "Advanced SQL performance project"
+        }
+      ],
+      "tutorials": [
+        {
+          "title": "SQL Tutorial",
+          "source": "W3Schools",
+          "level": "beginner",
+          "url": "https://www.w3schools.com/sql/",
+          "summary": "Interactive SQL tutorial with examples"
+        },
+        {
+          "title": "SQL Performance Explained",
+          "source": "Use The Index, Luke",
+          "level": "advanced",
+          "url": "https://use-the-index-luke.com/",
+          "summary": "Comprehensive guide to SQL performance optimization"
+        }
+      ]
+    },
+    "c": {
+      "courses": [
+        {
+          "title": "C Programming For Beginners",
+          "provider": "Udemy",
+          "level": "beginner",
+          "est_hours": 25,
+          "url": "https://www.udemy.com/course/c-programming-for-beginners/",
+          "summary": "Learn C programming fundamentals and syntax"
+        },
+        {
+          "title": "Advanced C Programming",
+          "provider": "Udemy",
+          "level": "intermediate",
+          "est_hours": 35,
+          "url": "https://www.udemy.com/course/advanced-c-programming/",
+          "summary": "Master advanced C concepts including pointers and memory management"
+        },
+        {
+          "title": "C Programming: Embedded Systems",
+          "provider": "Coursera",
+          "level": "advanced",
+          "est_hours": 40,
+          "url": "https://www.coursera.org/learn/embedded-systems",
+          "summary": "Advanced C programming for embedded systems development"
+        }
+      ],
+      "projects": [
+        {
+          "title": "Simple Calculator",
+          "level": "beginner",
+          "est_hours": 8,
+          "repo_idea": "Build a command-line calculator in C",
+          "summary": "Basic C project to practice fundamentals"
+        },
+        {
+          "title": "File Management System",
+          "level": "intermediate",
+          "est_hours": 20,
+          "repo_idea": "Create a file management system with CRUD operations",
+          "summary": "C project with file I/O operations"
+        },
+        {
+          "title": "Multithreaded Server",
+          "level": "advanced",
+          "est_hours": 35,
+          "repo_idea": "Develop a multithreaded server application in C",
+          "summary": "Advanced C project with networking and threading"
+        }
+      ],
+      "tutorials": [
+        {
+          "title": "C Programming Tutorial",
+          "source": "Learn-C.org",
+          "level": "beginner",
+          "url": "https://www.learn-c.org/",
+          "summary": "Interactive C programming tutorial"
+        },
+        {
+          "title": "GCC Documentation",
+          "source": "GNU",
+          "level": "advanced",
+          "url": "https://gcc.gnu.org/onlinedocs/",
+          "summary": "Official GCC compiler documentation and guides"
+        }
+      ]
+    },
+    "c++": {
+      "courses": [
+        {
+          "title": "Beginning C++ Programming",
+          "provider": "Udemy",
+          "level": "beginner",
+          "est_hours": 30,
+          "url": "https://www.udemy.com/course/beginning-c-plus-plus-programming/",
+          "summary": "Learn C++ fundamentals and object-oriented programming"
+        },
+        {
+          "title": "C++ For C Programmers",
+          "provider": "Coursera",
+          "level": "intermediate",
+          "est_hours": 35,
+          "url": "https://www.coursera.org/learn/c-plus-plus-a",
+          "summary": "Transition from C to C++ with advanced features"
+        },
+        {
+          "title": "Advanced C++ Programming",
+          "provider": "Udemy",
+          "level": "advanced",
+          "est_hours": 45,
+          "url": "https://www.udemy.com/course/advanced-c-programming/",
+          "summary": "Master advanced C++ concepts including templates and STL"
+        }
+      ],
+      "projects": [
+        {
+          "title": "Student Management System",
+          "level": "beginner",
+          "est_hours": 15,
+          "repo_idea": "Create a student management system using OOP principles",
+          "summary": "C++ OOP project for beginners"
+        },
+        {
+          "title": "Game Development with SFML",
+          "level": "intermediate",
+          "est_hours": 40,
+          "repo_idea": "Build a simple 2D game using SFML library",
+          "summary": "C++ game development project"
+        },
+        {
+          "title": "High-Performance Computing",
+          "level": "advanced",
+          "est_hours": 50,
+          "repo_idea": "Develop a high-performance computing application with multithreading",
+          "summary": "Advanced C++ performance project"
+        }
+      ],
+      "tutorials": [
+        {
+          "title": "C++ Tutorial",
+          "source": "cplusplus.com",
+          "level": "beginner",
+          "url": "https://www.cplusplus.com/doc/tutorial/",
+          "summary": "Comprehensive C++ tutorial and reference"
+        },
+        {
+          "title": "Modern C++ Programming",
+          "source": "isocpp.org",
+          "level": "advanced",
+          "url": "https://isocpp.org/",
+          "summary": "Official C++ standards and modern programming techniques"
+        }
+      ]
+    },
+    "javascript": {
+      "courses": [
+        {
+          "title": "JavaScript Basics",
+          "provider": "Udemy",
+          "level": "beginner",
+          "est_hours": 25,
+          "url": "https://www.udemy.com/course/javascript-basics-for-beginners/",
+          "summary": "Learn JavaScript fundamentals and basic programming concepts"
+        },
+        {
+          "title": "Modern JavaScript From The Beginning",
+          "provider": "Udemy",
+          "level": "intermediate",
+          "est_hours": 40,
+          "url": "https://www.udemy.com/course/modern-javascript-from-the-beginning/",
+          "summary": "Master modern JavaScript features and ES6+ syntax"
+        },
+        {
+          "title": "Advanced JavaScript Concepts",
+          "provider": "Udemy",
+          "level": "advanced",
+          "est_hours": 35,
+          "url": "https://www.udemy.com/course/advanced-javascript-concepts/",
+          "summary": "Deep dive into advanced JavaScript patterns and concepts"
+        }
+      ],
+      "projects": [
+        {
+          "title": "To-Do List App",
+          "level": "beginner",
+          "est_hours": 10,
+          "repo_idea": "Build a simple to-do list application with vanilla JavaScript",
+          "summary": "Basic JavaScript DOM manipulation project"
+        },
+        {
+          "title": "Weather App with API",
+          "level": "intermediate",
+          "est_hours": 25,
+          "repo_idea": "Create a weather application that fetches data from a weather API",
+          "summary": "JavaScript project with API integration"
+        },
+        {
+          "title": "Single Page Application",
+          "level": "advanced",
+          "est_hours": 45,
+          "repo_idea": "Develop a complete single page application with routing",
+          "summary": "Advanced JavaScript SPA project"
+        }
+      ],
+      "tutorials": [
+        {
+          "title": "JavaScript.info",
+          "source": "JavaScript.info",
+          "level": "beginner",
+          "url": "https://javascript.info/",
+          "summary": "Modern JavaScript tutorial from basics to advanced"
+        },
+        {
+          "title": "MDN JavaScript Guide",
+          "source": "Mozilla",
+          "level": "intermediate",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+          "summary": "Comprehensive JavaScript guide by Mozilla"
+        }
+      ]
+    },
+    "typescript": {
+      "courses": [
+        {
+          "title": "Understanding TypeScript",
+          "provider": "Udemy",
+          "level": "beginner",
+          "est_hours": 20,
+          "url": "https://www.udemy.com/course/understanding-typescript/",
+          "summary": "Learn TypeScript fundamentals and type system"
+        },
+        {
+          "title": "TypeScript: The Complete Developer's Guide",
+          "provider": "Udemy",
+          "level": "intermediate",
+          "est_hours": 30,
+          "url": "https://www.udemy.com/course/typescript-the-complete-developers-guide/",
+          "summary": "Master TypeScript for modern web development"
+        },
+        {
+          "title": "Advanced TypeScript Programming",
+          "provider": "Udemy",
+          "level": "advanced",
+          "est_hours": 25,
+          "url": "https://www.udemy.com/course/advanced-typescript-programming/",
+          "summary": "Advanced TypeScript patterns and techniques"
+        }
+      ],
+      "projects": [
+        {
+          "title": "TypeScript Calculator",
+          "level": "beginner",
+          "est_hours": 8,
+          "repo_idea": "Build a type-safe calculator with TypeScript",
+          "summary": "Basic TypeScript project to practice types"
+        },
+        {
+          "title": "API Client Library",
+          "level": "intermediate",
+          "est_hours": 20,
+          "repo_idea": "Create a type-safe API client library with TypeScript",
+          "summary": "TypeScript project with generics and interfaces"
+        },
+        {
+          "title": "Full-Stack TypeScript App",
+          "level": "advanced",
+          "est_hours": 40,
+          "repo_idea": "Develop a full-stack application with TypeScript on both frontend and backend",
+          "summary": "Advanced TypeScript full-stack project"
+        }
+      ],
+      "tutorials": [
+        {
+          "title": "TypeScript Handbook",
+          "source": "TypeScript Official",
+          "level": "beginner",
+          "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+          "summary": "Official TypeScript documentation and handbook"
+        },
+        {
+          "title": "TypeScript Deep Dive",
+          "source": "GitHub",
+          "level": "advanced",
+          "url": "https://basarat.gitbook.io/typescript/",
+          "summary": "Comprehensive TypeScript guide with advanced topics"
+        }
+      ]
+    },
+    "go": {
+      "courses": [
+        {
+          "title": "Learn How To Code: Google's Go (golang) Programming Language",
+          "provider": "Udemy",
+          "level": "beginner",
+          "est_hours": 30,
+          "url": "https://www.udemy.com/course/learn-how-to-code/",
+          "summary": "Learn Go programming language fundamentals"
+        },
+        {
+          "title": "Go: The Complete Developer's Guide",
+          "provider": "Udemy",
+          "level": "intermediate",
+          "est_hours": 25,
+          "url": "https://www.udemy.com/course/go-the-complete-developers-guide/",
+          "summary": "Master Go programming for backend development"
+        },
+        {
+          "title": "Advanced Go Programming",
+          "provider": "Udemy",
+          "level": "advanced",
+          "est_hours": 35,
+          "url": "https://www.udemy.com/course/advanced-go-programming/",
+          "summary": "Advanced Go concepts including concurrency patterns"
+        }
+      ],
+      "projects": [
+        {
+          "title": "CLI Tool",
+          "level": "beginner",
+          "est_hours": 12,
+          "repo_idea": "Build a command-line interface tool in Go",
+          "summary": "Basic Go project to practice fundamentals"
+        },
+        {
+          "title": "REST API Server",
+          "level": "intermediate",
+          "est_hours": 25,
+          "repo_idea": "Create a RESTful API server with Go and Gorilla Mux",
+          "summary": "Go web development project"
+        },
+        {
+          "title": "Concurrent Web Crawler",
+          "level": "advanced",
+          "est_hours": 40,
+          "repo_idea": "Develop a concurrent web crawler with Go routines",
+          "summary": "Advanced Go concurrency project"
+        }
+      ],
+      "tutorials": [
+        {
+          "title": "A Tour of Go",
+          "source": "Go Official",
+          "level": "beginner",
+          "url": "https://tour.golang.org/welcome/1",
+          "summary": "Interactive introduction to Go programming"
+        },
+        {
+          "title": "Go by Example",
+          "source": "GoByExample",
+          "level": "intermediate",
+          "url": "https://gobyexample.com/",
+          "summary": "Hands-on introduction to Go using annotated example programs"
+        }
+      ]
+    },
+    "rust": {
+      "courses": [
+        {
+          "title": "Rust Programming For Beginners",
+          "provider": "Udemy",
+          "level": "beginner",
+          "est_hours": 25,
+          "url": "https://www.udemy.com/course/rust-programming-for-beginners/",
+          "summary": "Learn Rust programming fundamentals and ownership system"
+        },
+        {
+          "title": "The Complete Rust Programming Course",
+          "provider": "Udemy",
+          "level": "intermediate",
+          "est_hours": 35,
+          "url": "https://www.udemy.com/course/rust-programming-complete-course/",
+          "summary": "Master Rust programming language concepts"
+        },
+        {
+          "title": "Advanced Rust Programming",
+          "provider": "Udemy",
+          "level": "advanced",
+          "est_hours": 30,
+          "url": "https://www.udemy.com/course/advanced-rust-programming/",
+          "summary": "Advanced Rust concepts including unsafe code and FFI"
+        }
+      ],
+      "projects": [
+        {
+          "title": "Command-Line Calculator",
+          "level": "beginner",
+          "est_hours": 10,
+          "repo_idea": "Build a simple command-line calculator in Rust",
+          "summary": "Basic Rust project to practice ownership"
+        },
+        {
+          "title": "Web Server",
+          "level": "intermediate",
+          "est_hours": 30,
+          "repo_idea": "Create a simple web server using Rust and Actix",
+          "summary": "Rust web development project"
+        },
+        {
+          "title": "Systems Programming Tool",
+          "level": "advanced",
+          "est_hours": 45,
+          "repo_idea": "Develop a systems programming tool with Rust",
+          "summary": "Advanced Rust systems programming project"
+        }
+      ],
+      "tutorials": [
+        {
+          "title": "The Rust Programming Language",
+          "source": "Rust Official",
+          "level": "beginner",
+          "url": "https://doc.rust-lang.org/book/",
+          "summary": "Official Rust programming language book"
+        },
+        {
+          "title": "Rust by Example",
+          "source": "RustByExample",
+          "level": "intermediate",
+          "url": "https://doc.rust-lang.org/rust-by-example/",
+          "summary": "Collection of runnable examples that illustrate various Rust concepts"
+        }
+      ]
+    },
+    "kotlin": {
+      "courses": [
+        {
+          "title": "Kotlin for Java Developers",
+          "provider": "Coursera",
+          "level": "beginner",
+          "est_hours": 20,
+          "url": "https://www.coursera.org/learn/kotlin-for-java-developers",
+          "summary": "Learn Kotlin fundamentals for Java developers"
+        },
+        {
+          "title": "The Complete Android Kotlin Developer Course",
+          "provider": "Udemy",
+          "level": "intermediate",
+          "est_hours": 50,
+          "url": "https://www.udemy.com/course/the-complete-kotlin-developer-course/",
+          "summary": "Master Kotlin for Android development"
+        },
+        {
+          "title": "Advanced Kotlin Programming",
+          "provider": "Udemy",
+          "level": "advanced",
+          "est_hours": 30,
+          "url": "https://www.udemy.com/course/advanced-kotlin-programming/",
+          "summary": "Advanced Kotlin concepts including coroutines and DSLs"
+        }
+      ],
+      "projects": [
+        {
+          "title": "Android Todo App",
+          "level": "beginner",
+          "est_hours": 15,
+          "repo_idea": "Build a simple todo application for Android using Kotlin",
+          "summary": "Basic Kotlin Android project"
+        },
+        {
+          "title": "Weather App with Coroutines",
+          "level": "intermediate",
+          "est_hours": 30,
+          "repo_idea": "Create a weather app using Kotlin coroutines for async operations",
+          "summary": "Kotlin project with coroutines"
+        },
+        {
+          "title": "Multiplatform Mobile App",
+          "level": "advanced",
+          "est_hours": 45,
+          "repo_idea": "Develop a multiplatform mobile app using Kotlin Multiplatform",
+          "summary": "Advanced Kotlin multiplatform project"
+        }
+      ],
+      "tutorials": [
+        {
+          "title": "Kotlin Documentation",
+          "source": "Kotlin Official",
+          "level": "beginner",
+          "url": "https://kotlinlang.org/docs/home.html",
+          "summary": "Official Kotlin programming language documentation"
+        },
+        {
+          "title": "Kotlin Koans",
+          "source": "JetBrains",
+          "level": "intermediate",
+          "url": "https://play.kotlinlang.org/koans",
+          "summary": "Interactive exercises to learn Kotlin syntax"
+        }
+      ]
+    },
+    "swift": {
+      "courses": [
+        {
+          "title": "iOS & Swift - The Complete iOS App Development Bootcamp",
+          "provider": "Udemy",
+          "level": "beginner",
+          "est_hours": 60,
+          "url": "https://www.udemy.com/course/ios-13-app-development-bootcamp/",
+          "summary": "Learn Swift programming and iOS development"
+        },
+        {
+          "title": "SwiftUI Masterclass",
+          "provider": "Udemy",
+          "level": "intermediate",
+          "est_hours": 40,
+          "url": "https://www.udemy.com/course/swiftui-masterclass/",
+          "summary": "Master SwiftUI for modern iOS app development"
+        },
+        {
+          "title": "Advanced Swift Programming",
+          "provider": "Udemy",
+          "level": "advanced",
+          "est_hours": 35,
+          "url": "https://www.udemy.com/course/advanced-swift-programming/",
+          "summary": "Advanced Swift concepts including protocol-oriented programming"
+        }
+      ],
+      "projects": [
+        {
+          "title": "Simple iOS Calculator",
+          "level": "beginner",
+          "est_hours": 15,
+          "repo_idea": "Build a basic calculator app for iOS using Swift",
+          "summary": "Basic Swift iOS project"
+        },
+        {
+          "title": "Weather App with Core Location",
+          "level": "intermediate",
+          "est_hours": 30,
+          "repo_idea": "Create a weather app that uses device location and weather API",
+          "summary": "Swift project with API integration"
+        },
+        {
+          "title": "Social Media App",
+          "level": "advanced",
+          "est_hours": 50,
+          "repo_idea": "Develop a complete social media application with Swift and Firebase",
+          "summary": "Advanced Swift full-stack project"
+        }
+      ],
+      "tutorials": [
+        {
+          "title": "Swift Documentation",
+          "source": "Apple",
+          "level": "beginner",
+          "url": "https://docs.swift.org/swift-book/",
+          "summary": "Official Swift programming language documentation"
+        },
+        {
+          "title": "Hacking with Swift",
+          "source": "Hacking with Swift",
+          "level": "intermediate",
+          "url": "https://www.hackingwithswift.com/",
+          "summary": "Free Swift tutorials and projects"
+        }
+      ]
+    }
+  },
+  "platforms": [
+    {
+      "name": "Coursera",
+      "url": "https://www.coursera.org",
+      "focus": ["data science", "ai and machine learning", "cloud computing", "web development", "ui/ux design", "python", "java", "sql", "c", "c++", "javascript", "typescript", "go", "rust", "kotlin", "swift"]
+    },
+    {
+      "name": "Udemy",
+      "url": "https://www.udemy.com",
+      "focus": ["web development", "mobile development", "game development", "devops", "python", "java", "sql", "c", "c++", "javascript", "typescript", "go", "rust", "kotlin", "swift"]
+    },
+    {
+      "name": "FreeCodeCamp",
+      "url": "https://www.freecodecamp.org",
+      "focus": ["web development", "data science", "python", "javascript"]
+    },
+    {
+      "name": "Pluralsight",
+      "url": "https://www.pluralsight.com",
+      "focus": ["web development", "devops", "cybersecurity", "cloud computing", "python", "java", "c", "c++", "javascript", "typescript"]
+    },
+    {
+      "name": "Udacity",
+      "url": "https://www.udacity.com",
+      "focus": ["data science", "ai and machine learning", "web development", "cloud computing", "python", "java", "javascript"]
+    },
+    {
+      "name": "edX",
+      "url": "https://www.edx.org",
+      "focus": ["data science", "ai and machine learning", "cybersecurity", "python", "java", "c", "c++"]
+    }
+  ],
+  "certifications": [
+    {
+      "title": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "domains": ["cloud computing"],
+      "levels": ["intermediate", "advanced"],
+      "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/"
+    },
+    {
+      "title": "Google Data Analytics Professional Certificate",
+      "issuer": "Google",
+      "domains": ["data science"],
+      "levels": ["beginner", "intermediate"],
+      "url": "https://www.coursera.org/professional-certificates/google-data-analytics"
+    },
+    {
+      "title": "CompTIA Security+",
+      "issuer": "CompTIA",
+      "domains": ["cybersecurity"],
+      "levels": ["beginner", "intermediate"],
+      "url": "https://www.comptia.org/certifications/security"
+    },
+    {
+      "title": "PCEP - Certified Entry-Level Python Programmer",
+      "issuer": "Python Institute",
+      "domains": ["python"],
+      "levels": ["beginner"],
+      "url": "https://pythoninstitute.org/pcep"
+    },
+    {
+      "title": "PCAP - Certified Associate in Python Programming",
+      "issuer": "Python Institute",
+      "domains": ["python"],
+      "levels": ["intermediate"],
+      "url": "https://pythoninstitute.org/pcap"
+    },
+    {
+      "title": "PCPP - Certified Professional in Python Programming",
+      "issuer": "Python Institute",
+      "domains": ["python"],
+      "levels": ["advanced"],
+      "url": "https://pythoninstitute.org/pcpp"
+    },
+    {
+      "title": "Oracle Certified Associate, Java SE 8 Programmer",
+      "issuer": "Oracle",
+      "domains": ["java"],
+      "levels": ["beginner"],
+      "url": "https://education.oracle.com/java-se-8-programmer-i/pexam_1Z0-808"
+    },
+    {
+      "title": "Oracle Certified Professional, Java SE 8 Programmer",
+      "issuer": "Oracle",
+      "domains": ["java"],
+      "levels": ["intermediate"],
+      "url": "https://education.oracle.com/java-se-8-programmer-ii/pexam_1Z0-809"
+    },
+    {
+      "title": "Oracle Certified Master, Java SE Developer",
+      "issuer": "Oracle",
+      "domains": ["java"],
+      "levels": ["advanced"],
+      "url": "https://education.oracle.com/java-se-11-developer/pexam_1Z0-819"
+    },
+    {
+      "title": "Microsoft Certified: Azure Data Fundamentals",
+      "issuer": "Microsoft",
+      "domains": ["sql"],
+      "levels": ["beginner"],
+      "url": "https://docs.microsoft.com/certifications/azure-data-fundamentals/"
+    },
+    {
+      "title": "Microsoft Certified: Azure Database Administrator Associate",
+      "issuer": "Microsoft",
+      "domains": ["sql"],
+      "levels": ["intermediate"],
+      "url": "https://docs.microsoft.com/certifications/azure-database-administrator-associate/"
+    },
+    {
+      "title": "C Programming Language Certified Associate",
+      "issuer": "C++ Institute",
+      "domains": ["c"],
+      "levels": ["beginner"],
+      "url": "https://cppinstitute.org/cpa-c-programming"
+    },
+    {
+      "title": "C Certified Professional Programmer",
+      "issuer": "C++ Institute",
+      "domains": ["c"],
+      "levels": ["intermediate"],
+      "url": "https://cppinstitute.org/cpp-c-programming"
+    },
+    {
+      "title": "C++ Certified Associate Programmer",
+      "issuer": "C++ Institute",
+      "domains": ["c++"],
+      "levels": ["beginner"],
+      "url": "https://cppinstitute.org/cpa-cpp-programming"
+    },
+    {
+      "title": "C++ Certified Professional Programmer",
+      "issuer": "C++ Institute",
+      "domains": ["c++"],
+      "levels": ["intermediate"],
+      "url": "https://cppinstitute.org/cpp-cpp-programming"
+    },
+    {
+      "title": "JavaScript Developer Certification",
+      "issuer": "W3Schools",
+      "domains": ["javascript"],
+      "levels": ["beginner"],
+      "url": "https://www.w3schools.com/cert/cert_javascript.asp"
+    },
+    {
+      "title": "TypeScript Certification",
+      "issuer": "TestDome",
+      "domains": ["typescript"],
+      "levels": ["intermediate"],
+      "url": "https://www.testdome.com/certificate/6b4c0a2b5d7e4f98a1b2c3d4e5f6a7b8"
+    },
+    {
+      "title": "Google Go Certification",
+      "issuer": "Google",
+      "domains": ["go"],
+      "levels": ["intermediate"],
+      "url": "https://cloud.google.com/certification/cloud-engineer"
+    },
+    {
+      "title": "Rust Certification",
+      "issuer": "Rust Foundation",
+      "domains": ["rust"],
+      "levels": ["intermediate"],
+      "url": "https://www.rust-lang.org/certification"
+    },
+    {
+      "title": "Kotlin Certification",
+      "issuer": "JetBrains",
+      "domains": ["kotlin"],
+      "levels": ["intermediate"],
+      "url": "https://blog.jetbrains.com/kotlin/2021/10/kotlin-certification-program-is-here/"
+    },
+    {
+      "title": "Apple Certified iOS Developer",
+      "issuer": "Apple",
+      "domains": ["swift"],
+      "levels": ["intermediate"],
+      "url": "https://developer.apple.com/certification/"
+    }
+  ]
+}
